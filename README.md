@@ -119,8 +119,8 @@ Visit our website periodically to download the latest version. We release update
 
 ## 🔗 Quick Links
 
-- **Download APK:** [pub-12c03d0a2ede410da4216bfc7d6566cb.r2.dev/ARYX_PLAY_v1.0.apk](https://pub-12c03d0a2ede410da4216bfc7d6566cb.r2.dev/ARYX_PLAY_v1.0.apk)
-- **Official Website:** [aryxplay.app](https://aryxplay.app/)
+- **Download APK:** [Download Now](https://pub-12c03d0a2ede410da4216bfc7d6566cb.r2.dev/ARYX_PLAY_v1.0.apk)
+- **Official Website:** [AryxPlay](https://aryxplay.vercel.app/)
 - **Contact:** [aryx.k6@gmail.com](mailto:aryx.k6@gmail.com)
 
 ## 📱 Compatible Devices
